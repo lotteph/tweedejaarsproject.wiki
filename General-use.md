@@ -1,0 +1,1 @@
+Weather and solar panel data can be generated using the match file, which calls the Weather_test and the scrape file.
