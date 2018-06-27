@@ -10,6 +10,34 @@ When initialized, this class loads all of the data from the train and test folde
 
 Trains a recurrent neural network. Takes the amount of epochs, the batch size, a name to save the model as, and a smoothing factor as input.
 
+### test_nn
+
+Loads a recurrent neural network. Takes the name of the saved neural network and a smoothing factor as input.
+
+### train_mlp
+
+Trains a fully connected neural network. Takes the amount of epochs, the batch size, a name to save the model as, and a smoothing factor as input.
+
+### ridge_regression
+
+Trains a ridge regression algorithm on the Weather and solar panel data from the train folder. It then predicts the solar panel output of the weather in the test folder.
+The function takes different parameters and a smoothing factor as input. It returns the predicted output.
+
+### Bayes_regression
+
+Trains a Bayes regression algorithm on the Weather and solar panel data from the train folder. It then predicts the solar panel output of the weather in the test folder.
+The function takes different parameters and a smoothing factor as input. It returns the predicted output.
+
+### decision tree
+
+Trains a decision tree on the Weather and solar panel data from the train folder. It then predicts the solar panel output of the weather in the test folder.
+The function takes a smoothing factor as input. It returns the predicted output.
+
+### k_nearest
+
+Trains a K Nearest Neighbors algorithm on the Weather and solar panel data from the train folder. It then predicts the solar panel output of the weather in the test folder.
+The function takes different parameters and a smoothing factor as input. It returns the predicted output.
+
 The smoothing factor is the standard deviation of a Gaussian smoothing over the predicted output
 
 It saves a neural network and returns a predicted output of the weather data and solar panel properties in the test folder.
