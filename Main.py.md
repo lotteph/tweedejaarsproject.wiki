@@ -16,7 +16,7 @@ Loads a recurrent neural network. Takes the name of the saved neural network and
 
 ### train_mlp
 
-Trains a fully connected neural network. Takes the amount of epochs, the batch size, a name to save the model as, and a smoothing factor as input.
+Trains a fully connected neural network.
 
 ### ridge_regression
 
