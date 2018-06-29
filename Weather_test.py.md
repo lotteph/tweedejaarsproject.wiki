@@ -5,3 +5,7 @@ Gets the weather of a calendar year. input is longitude, latitude and year
 makes times relavtive. input is db. output is new db
 
 # make_database
+Makes a weather database and saves it. input is longitude, latitude and year
+
+# _main_
+generates weather database. Input is postalcode and year
