@@ -1,0 +1,19 @@
+# Software
+Python 3.6
+## Python libraries
+* BeautifulSoup4
+* Calendar
+* Csv
+* Datetime
+* Json
+* Keras
+* Matplotlib
+* Mktime
+* Pandas
+* Os
+* Requests
+* Scipy
+* Sklearn
+* Sys
+* TensorFlow
+* Urllib
