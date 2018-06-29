@@ -10,5 +10,4 @@ Cleans solar data. Takes a panda containing solar data and returns a panda conta
 Creates a weather panda matched to the solar data panda. Takes solar panel data and weather data both in pandas. Returns a matched weather panda.
 
 ### match_data
-Matches weather and solar panel data of one year of a certain postal code. Takes a postal code, a year, the sid and the id of the website where the information comes from.
-
+Matches weather and solar panel data of one year of a certain postal code. Takes a postal code, a year, the sid and the id of the website where the information comes from. Returns two matches cdv's.
